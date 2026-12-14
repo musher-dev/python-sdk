@@ -180,6 +180,17 @@ path = musher.cache_path()  # cache directory path
 
 See the [examples/](examples/) directory for runnable code samples covering basic usage, Claude, OpenAI Agents, and PydanticAI integrations.
 
+## Development
+
+Work on this repository from [development-container](https://github.com/musher-dev/development-container),
+which provides Python 3.13, uv, Task and Lefthook. Clone and set it up there with
+`task repos:clone -- python-sdk` and `task repos:setup -- python-sdk`, then:
+
+```bash
+task setup   # uv sync --dev
+task check   # format + lint + types + test
+```
+
 ## License
 
 Apache-2.0
