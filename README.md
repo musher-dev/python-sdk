@@ -2,7 +2,7 @@
 
 # Musher Python SDK
 
-[![CI](https://github.com/musher-dev/python-sdk/actions/workflows/ci.yml/badge.svg)](https://github.com/musher-dev/python-sdk/actions/workflows/ci.yml)
+[![Validate](https://github.com/musher-dev/python-sdk/actions/workflows/validate.yml/badge.svg)](https://github.com/musher-dev/python-sdk/actions/workflows/validate.yml)
 [![PyPI](https://img.shields.io/pypi/v/musher-sdk)](https://pypi.org/project/musher-sdk/)
 
 Python SDK for the [Musher](https://musher.dev) bundle distribution platform. Pull versioned AI agent asset bundles — prompts, tool definitions, agent specs, and skills — into your Python applications.
